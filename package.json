@@ -1,0 +1,12 @@
+{
+  "name": "the-third-bell",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THE THIRD BELL: a top-down theatre stealth game backstage at the Grand Orpheum. 48 plays x 8 acts = 384 levels, 1,152 medals, 20 cover kinds.",
+  "license": "MIT",
+  "scripts": {
+    "serve": "node serve.ts",
+    "verify": "node tools/verify.mjs"
+  }
+}
